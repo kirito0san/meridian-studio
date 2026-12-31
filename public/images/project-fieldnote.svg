@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Editorial resource platform preview with structured articles and categories">
+  <defs><clipPath id="f-win"><rect x="16" y="14" width="768" height="572" rx="8"/></clipPath></defs>
+  <rect width="800" height="600" fill="#ECECE8"/>
+
+  <g clip-path="url(#f-win)">
+    <rect x="16" y="14" width="768" height="572" fill="#FAFAF8"/>
+    <rect x="16" y="14" width="768" height="34" fill="#F2F2EE"/>
+    <line x1="16" y1="48" x2="784" y2="48" stroke="#E2E2DB"/>
+    <circle cx="38" cy="31" r="4" fill="#D2D2CA"/>
+    <circle cx="52" cy="31" r="4" fill="#D2D2CA"/>
+    <circle cx="66" cy="31" r="4" fill="#D2D2CA"/>
+    <rect x="220" y="21" width="360" height="20" rx="4" fill="#FFFFFF" stroke="#E5E5DE"/>
+    <text x="400" y="35" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#8A8E8C">fieldnote.example</text>
+
+    <rect x="16" y="48" width="768" height="58" fill="#FFFFFF"/>
+    <line x1="16" y1="106" x2="784" y2="106" stroke="#E5E5DE"/>
+    <rect x="52" y="68" width="16" height="16" fill="#2F4B47"/>
+    <text x="78" y="82" font-family="Georgia, serif" font-size="17" letter-spacing="1.5" fill="#1F2E2B">FIELDNOTE</text>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#596562">
+      <text x="470" y="81">Guides</text>
+      <text x="526" y="81">Research</text>
+      <text x="598" y="81">Topics</text>
+      <text x="658" y="81">Sign in</text>
+    </g>
+
+    <text x="52" y="148" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="2" fill="#2F4B47">RESOURCE LIBRARY</text>
+    <text x="52" y="190" font-family="Georgia, serif" font-size="32" fill="#1F2E2B">Practical reading for</text>
+    <text x="52" y="226" font-family="Georgia, serif" font-size="32" fill="#1F2E2B">operations teams.</text>
+    <line x1="52" y1="256" x2="748" y2="256" stroke="#E5E5DE"/>
+
+    <!-- Sidebar -->
+    <text x="52" y="290" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" fill="#1F2E2B">TOPICS</text>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#596562">
+      <text x="52" y="318">Process &amp; planning</text>
+      <text x="52" y="342">Team practices</text>
+      <text x="52" y="366">Reporting</text>
+      <text x="52" y="390">Tools &amp; systems</text>
+    </g>
+
+    <!-- Article list -->
+    <line x1="220" y1="272" x2="748" y2="272" stroke="#E5E5DE"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.4" fill="#2F4B47">
+      <text x="220" y="290">GUIDE · 8 MIN READ</text>
+      <text x="220" y="382">RESEARCH · 6 MIN READ</text>
+      <text x="220" y="474">PRACTICE · 5 MIN READ</text>
+    </g>
+    <g font-family="Georgia, serif" font-size="17" fill="#1F2E2B">
+      <text x="220" y="315">Writing a process document people actually use</text>
+      <text x="220" y="407">How teams review their reporting cadence</text>
+      <text x="220" y="499">A calmer approach to weekly planning</text>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#6B7673">
+      <text x="220" y="338">A short framework for documenting repeatable work.</text>
+      <text x="220" y="430">Where to cut noise and keep the numbers that matter.</text>
+      <text x="220" y="522">Small adjustments that reduce status meetings.</text>
+    </g>
+    <line x1="220" y1="356" x2="748" y2="356" stroke="#E5E5DE"/>
+    <line x1="220" y1="448" x2="748" y2="448" stroke="#E5E5DE"/>
+    <line x1="220" y1="540" x2="748" y2="540" stroke="#E5E5DE"/>
+  </g>
+  <rect x="16" y="14" width="768" height="572" rx="8" fill="none" stroke="#D8D8D0"/>
+</svg>

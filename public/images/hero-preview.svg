@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="Browser preview of a clean architecture studio homepage">
+  <defs>
+    <clipPath id="window"><rect x="40" y="28" width="1120" height="704" rx="10"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="760" fill="#F1EFE9"/>
+
+  <g clip-path="url(#window)">
+    <!-- Browser chrome -->
+    <rect x="40" y="28" width="1120" height="704" fill="#FFFFFF"/>
+    <rect x="40" y="28" width="1120" height="46" fill="#F7F6F2"/>
+    <line x1="40" y1="74" x2="1160" y2="74" stroke="#E5E3DC"/>
+    <circle cx="68" cy="51" r="5" fill="#D8D5CD"/>
+    <circle cx="86" cy="51" r="5" fill="#D8D5CD"/>
+    <circle cx="104" cy="51" r="5" fill="#D8D5CD"/>
+    <rect x="300" y="38" width="600" height="26" rx="5" fill="#FFFFFF" stroke="#E8E6DF"/>
+    <text x="600" y="55" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B9599">northline.example</text>
+
+    <!-- Site navigation -->
+    <rect x="40" y="74" width="1120" height="66" fill="#FCFBF8"/>
+    <line x1="40" y1="140" x2="1160" y2="140" stroke="#EAE8E1"/>
+    <text x="92" y="114" font-family="Georgia, serif" font-size="19" letter-spacing="2.5" fill="#17262E">NORTHLINE</text>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#55636A">
+      <text x="826" y="113">Projects</text>
+      <text x="910" y="113">Studio</text>
+      <text x="988" y="113">Journal</text>
+      <text x="1066" y="113">Contact</text>
+    </g>
+
+    <!-- Site hero -->
+    <rect x="40" y="140" width="1120" height="400" fill="#FCFBF8"/>
+    <text x="92" y="212" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2.2" fill="#1F5A53">ARCHITECTURE &amp; INTERIORS</text>
+    <text x="92" y="278" font-family="Georgia, serif" font-size="46" fill="#17262E">Spaces shaped by</text>
+    <text x="92" y="332" font-family="Georgia, serif" font-size="46" fill="#17262E">light and everyday use.</text>
+    <text x="92" y="376" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#5D6B72">A small practice working on residential and</text>
+    <text x="92" y="398" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#5D6B72">commercial interiors, from first sketch to completion.</text>
+    <rect x="92" y="432" width="156" height="42" fill="#17262E"/>
+    <text x="170" y="458" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#FFFFFF">View projects</text>
+
+    <!-- Architectural photograph composition -->
+    <rect x="610" y="176" width="498" height="328" fill="#DDD6C9"/>
+    <rect x="610" y="176" width="498" height="228" fill="#EDE8DE"/>
+    <polygon points="610,404 890,404 838,176 610,176" fill="#D6CFC1"/>
+    <rect x="920" y="216" width="140" height="188" fill="#34454B"/>
+    <rect x="932" y="228" width="116" height="164" fill="#596B70"/>
+    <polygon points="932,228 1048,228 1048,330 932,392" fill="#87989C"/>
+    <rect x="648" y="330" width="196" height="74" fill="#C9BFAE"/>
+    <rect x="664" y="346" width="164" height="42" fill="#DED7C9"/>
+    <line x1="610" y1="404" x2="1108" y2="404" stroke="#B8AE9F" stroke-width="2"/>
+
+    <!-- Selected work row -->
+    <line x1="92" y1="578" x2="1108" y2="578" stroke="#E5E3DC"/>
+    <text x="92" y="610" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2" fill="#6E7C83">SELECTED PROJECTS</text>
+    <text x="1056" y="610" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1F5A53">All projects →</text>
+
+    <rect x="92" y="628" width="316" height="78" fill="#E4DED2"/>
+    <rect x="442" y="628" width="316" height="78" fill="#D9DDD9"/>
+    <rect x="792" y="628" width="316" height="78" fill="#E6E1DA"/>
+    <g font-family="Georgia, serif" font-size="14" fill="#17262E">
+      <text x="92" y="726">Ridge House</text>
+      <text x="442" y="726">The Corner Office</text>
+      <text x="792" y="726">Courtyard Pavilion</text>
+    </g>
+  </g>
+
+  <rect x="40" y="28" width="1120" height="704" rx="10" fill="none" stroke="#DCD9D1"/>
+</svg>
